@@ -4,7 +4,7 @@ Dátum: ??
 Prítomní: Matej Komlóssy, Jakub Toma, Filip Sekerka, Ján Majerský
 
 # Agenda
-Dohodnutie termínu stretnutia zo zadávateľom a príprava otázok na stretnutie
+Dohodnutie termínu stretnutia so zadávateľom a príprava otázok na stretnutie
 
 # Výsledky stretnutia
 
