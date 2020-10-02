@@ -14,7 +14,7 @@ Na zadávateľa sme si pripravili zoznam otázok:
 
 # Výsledky stretnutia
 Rozhovor zo stretnutia bol zaznamenaný na telefón a následne bude prepísaný do textovej podoby.<br>
-odkaz: (čaká na schválenie)
+
 
 # Naplánované úlohy
 Po stretnutí si pustíme zvukový záznam zo stretnutia a spoločne ho prepíšeme.
