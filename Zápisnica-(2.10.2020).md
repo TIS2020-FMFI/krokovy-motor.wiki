@@ -8,6 +8,10 @@ Vytváranie katalógu požiadaviek. <br>
 Prvé stretnutie s cvičiacim a prekonzultovanie predošlého stretnutia so zadávateľom.
 
 # Výsledky stretnutia
-
+Stretnutie sme nahrali, prepísali a poslali naspäť zadávateľovi. Zadaváteľ odpovedal, že do pondelka sa vyjadrí.
+Príprava otázok k stretnutie s cvičiacim.
 
 # Naplánované úlohy
+Filip - zapracovanie prípadných pripomienok od zadávateľa.
+Jano - štruktúra katalógu požiadaviek.
+Matej, Jakub - neusporiadaný, nie nutne konzistentný, úplný a jednoznačný zoznam požiadaviek
