@@ -15,7 +15,7 @@ Príprava otázok k stretnutie s cvičiacim: <br>
 - Nahrávanie dokumentácie na git ?
   - Nepotvrdená verzia prepisu stretnutia
   - Prvá verzia katalógových požiadaviek(KP)
-- Je potrebné pri nahrávaní dokumentácie vytvárať PR(Pull Request) ?
+- Je potrebné pri nahrávaní dokumentácie vytvárať PR(Pull Request) ?<br>
 Rozdelenie úloh na nasledujúci týždeň.
 
 # Naplánované úlohy
