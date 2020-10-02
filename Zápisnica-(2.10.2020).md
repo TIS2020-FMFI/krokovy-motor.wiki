@@ -3,7 +3,7 @@ Dátum: 2.10.2020 <br>
 Prítomní: Matej Komlóssy, Jakub Toma, Filip Sekerka, Ján Majerský <br>
 
 # Agenda
-Pravidelne stretnutie tímu je každý piatok o 12:00. <br>
+Pravidelne stretnutie tímu je každý piatok o 12:00 cez MS Teams <br>
 Vytváranie katalógu požiadaviek. <br>
 Prvé stretnutie s cvičiacim a prekonzultovanie predošlého stretnutia so zadávateľom.
 
