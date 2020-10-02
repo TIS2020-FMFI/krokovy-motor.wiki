@@ -12,6 +12,6 @@ Stretnutie sme nahrali, prepísali a poslali naspäť zadávateľovi. Zadaváte�
 Príprava otázok k stretnutie s cvičiacim.
 
 # Naplánované úlohy
-Filip - zapracovanie prípadných pripomienok od zadávateľa.
-Jano - štruktúra katalógu požiadaviek.
-Matej, Jakub - neusporiadaný, nie nutne konzistentný, úplný a jednoznačný zoznam požiadaviek
+Filip - zapracovanie prípadných pripomienok od zadávateľa. <br>
+Jano - štruktúra katalógu požiadaviek. <br>
+Matej, Jakub - neusporiadaný, nie nutne konzistentný, úplný a jednoznačný zoznam požiadaviek <br>
