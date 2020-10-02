@@ -9,7 +9,7 @@ Prvé stretnutie s cvičiacim a prekonzultovanie predošlého stretnutia so zad�
 
 # Výsledky stretnutia
 Stretnutie sme nahrali, prepísali a poslali naspäť zadávateľovi. Zadaváteľ odpovedal, že do pondelka sa vyjadrí.
-Príprava otázok k stretnutie s cvičiacim.
+Príprava otázok k stretnutiu s cvičiacim.
 
 # Naplánované úlohy
 Filip - zapracovanie prípadných pripomienok od zadávateľa. <br>
