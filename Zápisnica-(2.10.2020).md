@@ -12,7 +12,7 @@ Stretnutie sme nahrali, prepísali a poslali naspäť zadávateľovi. Zadaváte�
 Príprava otázok k stretnutie s cvičiacim: <br>
 - Je potrebné nahrať dokumentáciu a zdrojové kódy poskytnuté od zadávateľa nahrať na GIT ?
 - Vytváranie "Documentation branch" a spájanie s master branch ?
-- Nahrávanie dokumentácie na git ?:
+- Nahrávanie dokumentácie na git ?
   - Nepotvrdená verzia prepisu stretnutia
   - Prvá verzia katalógových požiadaviek(KP)
 - Je potrebné pri nahrávaní dokumentácie vytvárať PR(Pull Request) ?
