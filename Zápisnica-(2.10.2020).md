@@ -16,7 +16,8 @@ Príprava otázok k stretnutie s cvičiacim: <br>
   - Nepotvrdená verzia prepisu stretnutia
   - Potvrdená verzia prepisu stretnutia
   - Prvá verzia katalógových požiadaviek(KP)
-- Je potrebné pri nahrávaní dokumentácie vytvárať PR(Pull Request) ?<br>
+- Je potrebné pri nahrávaní dokumentácie vytvárať PR(Pull Request) ?
+<br>
 Rozdelenie úloh na nasledujúci týždeň.
 
 # Naplánované úlohy
