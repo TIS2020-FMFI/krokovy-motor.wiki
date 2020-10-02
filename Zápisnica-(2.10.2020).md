@@ -8,8 +8,9 @@ Vytváranie katalógu požiadaviek. <br>
 Prvé stretnutie s cvičiacim a prekonzultovanie predošlého stretnutia so zadávateľom.
 
 # Výsledky stretnutia
-Stretnutie sme nahrali, prepísali a poslali naspäť zadávateľovi. Zadaváteľ odpovedal, že do pondelka sa vyjadrí.
-Príprava otázok k stretnutiu s cvičiacim.
+Stretnutie sme nahrali, prepísali a poslali naspäť zadávateľovi. Zadaváteľ odpovedal, že do pondelka sa vyjadrí. <br>
+Príprava otázok k stretnutie s cvičiacim. <br>
+Rozdelenie úloh na nasledujúci týždeň.
 
 # Naplánované úlohy
 Filip - zapracovanie prípadných pripomienok od zadávateľa. <br>
