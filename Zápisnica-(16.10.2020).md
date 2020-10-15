@@ -1,0 +1,12 @@
+Dátum: 16.10.2020 <br>
+Čas: 12:00 <br>
+Prítomní: Matej Komlóssy, Jakub Toma, Filip Sekerka, Ján Majerský <br>
+
+# Agenda
+Konzultácie ohľadom katalógu požiadaviek a implementácia dodatočných zmien od zadávateľa.<br>
+Finalizácia špecifikácie požiadaviek. <br>
+
+# Výsledky stretnutia
+
+
+# Naplánované úlohy
