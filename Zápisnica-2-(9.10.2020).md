@@ -11,9 +11,6 @@ Komunikácia s mikročipom a analýza knižnice jSerialComm. <br>
 Dokumentácia k spektrometru uploadnutá na git. <br>
 Rozdelenie úloh na nasledujúci týždeň. <br>
 <br>
-**Otázky na cvičiaceho:**
-Detekcia portu na ktorom beží uvedený čip ? <br>
-Testovanie Java -> Arduino ?
 
 # Naplánované úlohy
 ****katalóg požiadaviek:****
