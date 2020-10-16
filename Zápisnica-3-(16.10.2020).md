@@ -8,6 +8,10 @@ Finalizácia špecifikácie požiadaviek. <br>
 Začať s implementovaním spektrometra a čipu.
 
 # Výsledky stretnutia
+**otázky na cvičiaceho**
+<br>
+Detekcia portu na ktorom beží uvedený čip ? <br>
+Testovanie Java -> Arduino ?
 
 
 # Naplánované úlohy
