@@ -14,5 +14,5 @@ Testovanie Java -> Arduino ?
 
 
 # Naplánované úlohy
-Začať s implementovaním spektrometra - Matej, Filip.<br>
-Otestovať knižnicu jSerialComm. Nejaký základný program pre arduino, komunikácia cez javu s arduinom - https://www.instructables.com/Arduino-Function-Serialread-And-SerialreadString/<br>
+Matej, Filip - začať s implementovaním spektrometra.<br>
+Jakub, Jano - otestovať knižnicu jSerialComm. Nejaký základný program pre arduino, aby vyskúšali tú knižniicu v jave. https://www.instructables.com/Arduino-Function-Serialread-And-SerialreadString/<br>
