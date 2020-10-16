@@ -5,7 +5,6 @@ Prítomní: Matej Komlóssy, Jakub Toma, Filip Sekerka, Ján Majerský <br>
 # Agenda
 Konzultácie ohľadom katalógu požiadaviek a implementácia dodatočných zmien od zadávateľa.<br>
 Finalizácia špecifikácie požiadaviek. <br>
-Začať s implementovaním spektrometra a čipu.
 
 # Výsledky stretnutia
 **otázky na cvičiaceho**
@@ -15,3 +14,4 @@ Testovanie Java -> Arduino ?
 
 
 # Naplánované úlohy
+Začať s implementovaním spektrometra a čipu.
