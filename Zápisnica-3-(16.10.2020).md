@@ -15,3 +15,4 @@ Testovanie Java -> Arduino ?
 
 # Naplánované úlohy
 Začať s implementovaním spektrometra a čipu.
+https://www.instructables.com/Arduino-Function-Serialread-And-SerialreadString/
