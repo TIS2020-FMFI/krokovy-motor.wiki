@@ -14,5 +14,5 @@ Testovanie Java -> Arduino ?
 
 
 # Naplánované úlohy
-Začať s implementovaním spektrometra - Matej, Filip.
-Základný program pre arduino, komunikácia cez javu s arduinom - https://www.instructables.com/Arduino-Function-Serialread-And-SerialreadString/
+Začať s implementovaním spektrometra - Matej, Filip.<br>
+Základný program pre arduino, komunikácia cez javu s arduinom - https://www.instructables.com/Arduino-Function-Serialread-And-SerialreadString/<br>
