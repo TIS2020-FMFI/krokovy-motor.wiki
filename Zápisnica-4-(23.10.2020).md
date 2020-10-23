@@ -15,6 +15,6 @@ Jakub, Jano - možnosti odchytávania komunikácie pomocou Arduino.<br>
 * Počúvanie portov pomocou jserial library
 
 # Naplánované úlohy
-1. Matej, Filip - Tvorba class diagramu<br>
-2. Jakub - Tvorba grafického rozhrania pomocou Moqups
-3. Jano - Štruktúra dokumentu návrh
+* Matej, Filip - Tvorba class diagramu<br>
+* Jakub - Tvorba grafického rozhrania pomocou Moqups
+* Jano - Štruktúra dokumentu návrh
