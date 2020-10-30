@@ -11,7 +11,7 @@ Rozdelenie úloh na ďalší týždeň.<br>
 Jakub s Janom otestovali komunikáciu s arduinom cez javu a ukázali nam ukážku kódu.<br>
 Jakub nám predstavil prvú verziu používateľského rozhrania, ktorú sme spoločne prediskutovali a navrhli zlepšenia.<br>
 Filip s Matejom spravili a odprezentovali state a component diagramy. Component diagram sme ešte zvlášť prediskutovali.<br>
-Jano spravil štruktúru dokumentu návrhu.<br>
+Jano spravil štruktúru dokumentu návrhu, navrhol a vytvoril vektorový formát loga a ikonku pre aplikáciu.<br>
 
 # Naplánované úlohy
 * Matej, Filip - Testovací program pre spektrometer, class diagram a popísať to.
