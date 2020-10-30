@@ -12,7 +12,7 @@ Jakub s Janom otestovali komunikáciu s arduinom cez javu a ukázali nam ukážk
 Jakub nám predstavil prvú verziu používateľského rozhrania, ktorú sme spoločne prediskutovali a navrhli zlepšenia.<br>
 Filip s Matejom spravili a odprezentovali state a component diagramy. Component diagram sme ešte zvlášť prediskutovali.<br>
 Jano spravil štruktúru dokumentu návrhu, navrhol a vytvoril vektorový formát loga a ikonku pre aplikáciu.<br>
-
+Filip komunikoval so zadávateľom ohľadom katalógu požiadaviek.<br>
 # Naplánované úlohy
 * Matej, Filip - Testovací program pre spektrometer, class diagram a popísať to.
 * Jakub - Spracovať pripomienky k uživateľskému rozhraniu, podrobný dátový model formátov súborov
