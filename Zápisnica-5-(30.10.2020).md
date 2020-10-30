@@ -14,6 +14,6 @@ Filip s Matejom spravili a odprezentovali state a component diagramy. Component 
 Jano spravil štruktúru dokumentu návrhu.<br>
 
 # Naplánované úlohy
-* Matej,Filip - Testovací program pre spektrometer, class diagram a popísať to.
+* Matej, Filip - Testovací program pre spektrometer, class diagram a popísať to.
 * Jakub - Spracovať pripomienky k uživateľskému rozhraniu, podrobný dátový model formátov súborov
 * Jano - Vypracovať špecifikáciu vonkajších interfaceov, vypracovanie úvodu do dokumentu návrhu, podrobný dátový model formátov súborov
