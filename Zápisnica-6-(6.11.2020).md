@@ -9,11 +9,10 @@ Zhodnotenie testovacieho programu pre spektrometer a class diagramu.<br>
 Rozdelenie úloh na ďalší týždeň.<br>
 
 # Výsledky stretnutia
-Jano s Jakubom tímu predstavili vykonané zmeny v dokumente návrh. <br>
-Následne sme vykonal tam spoločne nejaké drobné zmeny a štylistické úpravy <br>
-Zahrnuli sme knižnicu do komunikačného protokolu v dokumente návrh. <br>
-Filip s Matejom nám odprezentovali class diagram a odkomunikovali sme nepotrebné vygenerované vzťahy. <br>
+Jakubom a Jano tímu predstavil vykonané zmeny v dokumente návrh, kde sme následne vykonali štylistické úpravy.<br>
+Jano predstavil tímu špecifikáciu vonkajších interfejsov a komunikačné protokoly - celú špecifikáciu aj komunikačné protokoly sme prešli a upravili.<br>
+Jakub predstavil formát súborov(ukladanie meraní a konfigurácie) - pripomienky sme opravili<br>.
+Filip s Matejom nám odprezentovali vytvorený clas diagram, ktorý sme celý podrobne prešli a prediskutivali a odkomunikovali sme nepotrebné vygenerované vzťahy. <br>
 
-<br>
 # Naplánované úlohy
 Filip - fixnutie class diagramu a konzultovanie so zadavatelom ohladom GUI .......
