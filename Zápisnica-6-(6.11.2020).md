@@ -19,7 +19,7 @@ Filip s Matejom nám odprezentovali vytvorený clas diagram, ktorý sme celý po
 Stretnutie so zadávateľom ohľadom GUI návrhu.<br>
 Začiatok s implementáciou GUI a implementáciou pre kontrolu nastavení parametrov.<br>
 Filip - opravenie class diagramu a dohodnutie stretnutia so zadávateľom ohľadom prezentácue GUI návrhu, dokončenie interface-u pre omnidriver.
-Matej - 
-Janči - 
-Jakub -
+Matej - <br>
+Janči - <br>
+Jakub - <br>
 
