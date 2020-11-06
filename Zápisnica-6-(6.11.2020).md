@@ -15,5 +15,6 @@ Jakub predstavil formát súborov(ukladanie meraní a konfigurácie) - pripomien
 Filip s Matejom nám odprezentovali vytvorený clas diagram, ktorý sme celý podrobne prešli a prediskutivali a odkomunikovali sme nepotrebné vygenerované vzťahy. <br>
 
 # Naplánované úlohy - spresníme po stretnutí s cvičiacim
-Začiatok s implementáciou GUI a implementáciou pre kontrolu nastavení parametrov.
-Filip - fixnutie class diagramu a konzultovanie so zadavatelom ohladom GUI .......
+Stretnutie so zadávateľom ohľadom GUI návrhu.<br>
+Začiatok s implementáciou GUI a implementáciou pre kontrolu nastavení parametrov.<br>
+Filip - fixnutie class diagramu a dohodnutie stretnutia so zadávateľom ohľadom prezentácue GUI návrhu.
