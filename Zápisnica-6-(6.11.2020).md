@@ -18,4 +18,4 @@ Filip s Matejom nám odprezentovali vytvorený clas diagram, ktorý sme celý po
 # Naplánované úlohy - spresníme po stretnutí s cvičiacim
 Stretnutie so zadávateľom ohľadom GUI návrhu.<br>
 Začiatok s implementáciou GUI a implementáciou pre kontrolu nastavení parametrov.<br>
-Filip - fixnutie class diagramu a dohodnutie stretnutia so zadávateľom ohľadom prezentácue GUI návrhu.
+Filip - opravenie class diagramu a dohodnutie stretnutia so zadávateľom ohľadom prezentácue GUI návrhu.
