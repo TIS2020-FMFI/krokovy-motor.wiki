@@ -25,9 +25,9 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
 5. Matej fixol triedu configuration file.<br>
    Vytvoril triedy pre kontrolu parametrov.
 
-# Naplánované úlohy
-Filip - naplánovať termín ďalšieho stretnutia určeného na testovanie....<br>
-<br>
-<br>
-<br>
+# Naplánované úlohy - doplníme po stretnutí s cvičiacim
+Filip - naplánovať termín ďalšieho stretnutia určeného na testovanie<br>
+Filip, Jakub - naprogramovanie eventhandler-ov pre všetky tlačidlá a vytváranie konfiguračného súboru.<br>
+Matej - naprogramovanie triedy kontrola parametrov.<br>
+Janči - naprogramovanie triedy <br>
 
