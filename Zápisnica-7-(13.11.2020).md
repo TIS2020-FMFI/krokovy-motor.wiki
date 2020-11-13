@@ -28,6 +28,6 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
 # Naplánované úlohy - doplníme po stretnutí s cvičiacim
 Filip - naplánovať termín ďalšieho stretnutia určeného na testovanie<br>
 Filip, Jakub - naprogramovanie eventhandler-ov pre všetky tlačidlá a vytváranie konfiguračného súboru.<br>
-Matej - naprogramovanie triedy kontrola parametrov, naprogramovanie série meraní.<br>
+Matej - naprogramovanie kontroly parametrov, naprogramovanie série meraní.<br>
 Janči - naprogramovanie ovládania motora.<br>
 
