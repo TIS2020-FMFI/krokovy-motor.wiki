@@ -21,7 +21,7 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
 3. Jano vytvoril testovacie scenáre.<br>
    Na tímovom stretnutí boli scenáre odprezentované.<br>
    Dodatočné zmeny boli následne doplnené.
-4. Filip fixol triedny diagram a dokončil interface pre omniDriver.
+4. Filip fixol triedny diagram a dokončil popis pre komunikáciu s omniDriver.
 5. Matej fixol triedu configuration file.<br>
    Vytvoril triedy pre kontrolu parametrov.
 
