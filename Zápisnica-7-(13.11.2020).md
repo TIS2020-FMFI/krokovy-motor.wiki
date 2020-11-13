@@ -18,7 +18,7 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
 1. Dňa 11.11. o 12:00 tím predstavil zadávateľovi návrh GUI.<br>
    Návrh bol schválený.
 2. Podľa daného návrhu Jakub  a Filip vytvorili prototyp GUI pomocou JavaFx.
-3. Jano vytvoril testovacie scenáre a Jakub ich doplnil.<br>
+3. Jano vytvoril testovacie scenáre.<br>
    Na tímovom stretnutí boli scenáre odprezentované.<br>
    Dodatočné zmeny boli následne doplnené.
 4. Filip fixol triedny diagram a dokončil interface pre omniDriver.
