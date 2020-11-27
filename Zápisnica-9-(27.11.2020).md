@@ -30,11 +30,9 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
     Popritom si tím získaval informácie o tejto metóde aj z iných zdrojov. 
 
 # Naplánované úlohy - doplníme po stretnutí s cvičiacim
+### V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v agende:
 <br>
-<br>
-V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v agende:
-<br>
-Testovanie implementovaného kódu.<br>
-Riešenie vzniknutých bugov, ktoré sa zobrazili pri testovaní.<br>
-Implementovanie metódy na hľadanie miním.<br>
+1. Testovanie implementovaného kódu.<br>
+2. Riešenie vzniknutých bugov, ktoré sa zobrazili pri testovaní.<br>
+3. Implementovanie metódy na hľadanie miním.<br>
 
