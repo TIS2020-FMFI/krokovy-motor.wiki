@@ -1,5 +1,5 @@
 Dátum: 27.11.2020 <br>
-Čas: 12:00 <br>
+Čas: 17:30 <br>
 Prítomní: Matej Komlóssy, Jakub Toma, Filip Sekerka, Ján Majerský <br>
 
 # Agenda
@@ -32,6 +32,6 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
 # Naplánované úlohy
 <br>
 1. Testovanie implementovaného kódu.<br>
-2. Riešenie vzniknutých bugov, ktoré sa zobrazili pri testovaní.<br>
-3. Implementovanie metódy na hľadanie miním.<br>
+2. Riešenie vzniknutých detailov, ktoré sa zobrazili pri testovaní.<br>
+3. Implementovanie metódy na hľadanie miním podľa návodu, ktorý nám zašle zadávateľ().<br>
 
