@@ -11,21 +11,27 @@ Prítomní: Matej Komlóssy, Jakub Toma, Filip Sekerka, Ján Majerský <br>
 # Výsledky stretnutia
 V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v agende:
 
-0. Matej a Filip vytvorili triedu na meranie a ukladanie šumu, testovali funkcionalitu GUI,
-   vytvorenú v predošlom týždni. Jakub testoval triedu SimpleRegresion z knižnice 
-   org.apache.commons.math3 pre tvorbu Jano dokončil triedu pre ovládanie stepperMotora.
+0. 
+  - Matej a Filip vytvorili triedu na meranie a ukladanie šumu, testovali funkcionalitu GUI,
+   vytvorenú v predošlom týždni.
+  - Jakub testoval triedu SimpleRegresion z knižnice org.apache.commons.math3 pre tvorbu
+  - Jano dokončil triedu pre ovládanie stepperMotora.
 
-1. Filip a Matej sa osobne stretli so zadávateľom a na zariadenie na ktorom bude implementovaný informačný systém
-   nainštalovali potrebný softvér. Otestovali zároveň funkcionalitu GUI a príslušné event-handlers.
+1. 
+  - Filip a Matej sa osobne stretli so zadávateľom a na zariadenie na ktorom bude implementovaný informačný systém
+   nainštalovali potrebný softvér. 
+  - Otestovali zároveň funkcionalitu GUI a príslušné event-handlers.
 
-2. Tím mal počas víkendu spoločné stretnutie kde spoločne konzultovali ako implementovať funkciu na výpočet miním. 
-   Po tomto stretnutí oslovilizadávateľa, ktorý navrhol matematickú metódu
-   - prekladanie paraboly pomocou bodov najmenších štvorcov. Kvôli ďalším potrebným detailom sa tím rozhodol
-   konzultovať zadávateľa. Popritom si tím získaval informácie o tejto metóde aj z iných zdrojov. 
+2. 
+  - Tím mal počas víkendu spoločné stretnutie kde spoločne konzultovali ako implementovať funkciu na výpočet miním. 
+  - Po tomto stretnutí oslovili zadávateľa, ktorý navrhol matematickú metódu
+  - prekladanie paraboly pomocou bodov najmenších štvorcov. 
+  - Kvôli ďalším potrebným detailom sa tím rozhodol konzultovať zadávateľa. 
+    Popritom si tím získaval informácie o tejto metóde aj z iných zdrojov. 
 
 # 3. Naplánované úlohy - doplníme po stretnutí s cvičiacim
 <br>
-Budú upresnené po stretnutí s cvičiacim.
+**Budú upresnené po stretnutí s cvičiacim.**
 <br>
 - Testovanie implementovaného kódu.
 - Riešenie vzniknutých bugov, ktoré sa zobrazili pri testovaní.
