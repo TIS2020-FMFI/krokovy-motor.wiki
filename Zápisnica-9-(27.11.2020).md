@@ -29,11 +29,10 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
   - Kvôli ďalším potrebným detailom sa tím rozhodol konzultovať zadávateľa. 
     Popritom si tím získaval informácie o tejto metóde aj z iných zdrojov. 
 
-# Výsledky stretnutia
+# Naplánované úlohy - doplníme po stretnutí s cvičiacim
+<br>
 <br>
 V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v agende:
-<br>
-### Budú upresnené po stretnutí s cvičiacim.
 <br>
 Testovanie implementovaného kódu.<br>
 Riešenie vzniknutých bugov, ktoré sa zobrazili pri testovaní.<br>
