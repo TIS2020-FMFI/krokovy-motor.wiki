@@ -31,7 +31,8 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
 
 # Naplánované úlohy
 <br>
-1. Testovanie implementovaného kódu.<br>
-2. Riešenie vzniknutých detailov, ktoré sa zobrazili pri testovaní.<br>
-3. Implementovanie metódy na hľadanie miním podľa návodu, ktorý nám zašle zadávateľ().<br>
-
+1. Riešenie vzniknutých detailov, ktoré sa zobrazili pri testovaní.<br>
+2. Jano a Jakub - debugovanie a testovanie prototypu triedy stepperMotor
+3. Jano - vizuálna Úprava a finalizácia dokumentu návrh
+4. Matej a Filip - ovládanie motora z GUI
+5. Tím - počítanie miním podľa návodu, ktorý nám má poskytnúť zadávateľ.
