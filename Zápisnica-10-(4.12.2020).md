@@ -6,7 +6,9 @@ Prítomní: Matej Komlóssy, Jakub Toma, Filip Sekerka, Ján Majerský <br>
 0. rekapitulácia úloh
 1. implementácia výpočtu miním
 2. stretnutie so zadávateľom
-3. rozdelenie úloh na ďalší týždeň.<br>
+3. rozdelenie úloh na ďalší týždeň
+4. otázky na cvičiaceho
+<br>
 
 # Výsledky stretnutia
 V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v agende:
@@ -19,8 +21,8 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
 1. implementácia výpočtu miním
   - V priebehu 1.12. prebehlo tímové stretnutie ohľadom výpočtu miním intenzít pre vlnovú dĺžku
   - Toto stretnutie sa nahrávalo a boli konzultované rôzne metódy, ktoré by sa mohli zaimplementovať
-  - Na základe tohto stretnutia Jakub vytvoril triedu pre výpočet miním a triedu, ktorá slúži na výpočet
-  - Polynomiálnej regresie, ktorú zaimplementoval do triedy pre hľadanie miním.
+  - Na základe tohto stretnutia Jakub vytvoril triedu pre výpočet miním a triedu, a triedy na výpočet
+    polynomiálnej regresie, ktorú zaimplementoval do triedy pre hľadanie miním.
   - Tieto postupy sa následne konzultovali v skupine.
 
 2. stretnutie so zadávateľom a testovanie
@@ -38,3 +40,7 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
 3.<br>
 4.<br>
 5.<br>
+
+# Otázky na cvičiaceho
+1. git ignore <br>
+2. packovanie knižníc do súboru a includovanie u zadávateľa <br> 
