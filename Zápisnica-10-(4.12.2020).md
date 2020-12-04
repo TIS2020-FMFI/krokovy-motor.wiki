@@ -35,11 +35,14 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
 <br>
 **UPRESNÍME PO STRETNUTÍ S CVIČIACIM**
 <br>
-1. Testovanie hľadania miním na reálnych dátach a následné vykreslovanie grafu minimálnych intenzít.<br>
-2.<br>
-3.<br>
-4.<br>
-5.<br>
+1. Jakub - oprava chýb v triede pre hľadanie miním<br>
+2. Jano - vizualizácia kontroliek pri zmene pripojenia<br>
+3. Filip - výpočet aktuálneho uhla pomocou theta<br>
+4. Matej - kontrola vstupov<br>
+5. Tím - refactor GUI triedy<br>
+6. Tím - testovanie hľadania miním na reálnych dátach <br>
+   a následné vykreslovanie grafu minimálnych intenzít.<br>
+
 
 # Otázky na cvičiaceho
 1. git ignore <br>
