@@ -15,12 +15,13 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
 
 ## 0. Rekapitulácia úloh
   - Jakub dokončil triedu pre hľadanie miním a opravil spozorované chyby.
-  - Na tento commit následne naviazal Matej, ktorý zefektívnil spôsob ukladania dát do pomocnej štruktúry,
-    ktorá sa využíva v tejto triede.
+  - Na tento commit následne naviazal Matej, ktorý zefektívnil spôsob ukladania 
+    dát do pomocnej štruktúry, ktorá sa využíva v tejto triede.
   - Matej ďalej zaimplementoval kontrolu vstupov.
-  - Filip zaimplementoval "zobrazovanie thety" počas merania a prvok umožňujúci výber konkrétneho portu 
-    pre sériovú komunikáciu s krokovým motorom.
-  - Jano naprogramoval pingovanie jednotlivých portov za účelom otvorenia portu a následnej komunikácie.
+  - Filip zaimplementoval "zobrazovanie thety" počas merania a prvok umožňujúci 
+    výber konkrétneho portu pre sériovú komunikáciu s krokovým motorom.
+  - Jano naprogramoval pingovanie jednotlivých portov za účelom 
+    otvorenia portu a následnej komunikácie.
 
 ## 1. Testovanie výberu a následného pingovania jednotlivých portov
   - Následne tento prvok Jano a Jakub otestovali pomocou zariadenia arduino a spoločne aj so zvyškom tímu.
