@@ -32,8 +32,7 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
  - Testovanie prebehne pomocou programu anydesk a na testovaní sa zúčastňuje celý tím.
 
 ## 3. Naplánované úlohy
-<br>
-**UPRESNÍME PO STRETNUTÍ S CVIČIACIM**
+UPRESNÍME PO STRETNUTÍ S CVIČIACIM
 <br>
 1. Jakub - <br>
 2. Jano - <br>
