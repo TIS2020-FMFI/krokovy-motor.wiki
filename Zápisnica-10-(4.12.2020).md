@@ -33,8 +33,6 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
 
 # Naplánované úlohy
 <br>
-**UPRESNÍME PO STRETNUTÍ S CVIČIACIM**
-<br>
 1. Jakub - oprava chýb v triede pre hľadanie miním<br>
 2. Jano - vizualizácia kontroliek pri zmene pripojenia<br>
 3. Filip - výpočet aktuálneho uhla pomocou theta<br>
