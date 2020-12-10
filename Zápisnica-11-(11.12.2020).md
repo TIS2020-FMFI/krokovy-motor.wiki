@@ -15,18 +15,19 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
 
 ## 0. Rekapitulácia úloh
   - Jakub dokončil triedu pre hľadanie miním a opravil spozorované chyby.
-  - Na tento commit následne naviazal Matej, ktorý zefektívnil spôsob ukladania 
+  - Na tento commit následne naviazal Matej, ktorý zefektívnil spôsob ukladania<br>
     dát do pomocnej štruktúry, ktorá sa využíva v tejto triede.
   - Matej ďalej zaimplementoval kontrolu vstupov.
-  - Filip zaimplementoval "zobrazovanie thety" počas merania a prvok umožňujúci 
+  - Filip zaimplementoval "zobrazovanie thety" počas merania a prvok umožňujúci<br>
     výber konkrétneho portu pre sériovú komunikáciu s krokovým motorom.
-  - Jano naprogramoval pingovanie jednotlivých portov za účelom 
+  - Jano naprogramoval pingovanie jednotlivých portov za účelom<br>
     otvorenia portu a následnej komunikácie.
 
 ## 1. Testovanie výberu a následného pingovania jednotlivých portov
-  - Následne tento prvok Jano a Jakub otestovali pomocou zariadenia arduino a spoločne aj so zvyškom tímu.
-  - ošetrili vzniknuté chybové hlásenia, ktoré nastalo pri pingovaní portov.
-  - V priebehu víkendu ukutočnili testovanie kontrolky zobrazujúcej pripojenie pri zmene portov, testovanie prebehlo úspešne.
+  - Následne tento prvok Jano a Jakub otestovali pomocou zariadenia arduino.
+  - A spoločne aj so zvyškom tímu ošetrili vzniknuté chybové hlásenia, ktoré nastalo pri pingovaní portov.
+  - V priebehu víkendu ukutočnili testovanie kontrolky zobrazujúcej pripojenie pri zmene portov.
+  - Testovanie prebehlo úspešne.
 
 ## 2. Online stretnutie so zadávateľom a testovanie
  - Tím má dohodnuté stretnutie so zadávateľom, ktoré prebehne online 11.12.2020 od 13:00.
