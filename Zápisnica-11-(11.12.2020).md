@@ -13,7 +13,7 @@ Prítomní: Matej Komlóssy, Jakub Toma, Filip Sekerka, Ján Majerský <br>
 # Výsledky stretnutia
 V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v agende:
 
-0. rekapitulácia úloh
+## 0. Rekapitulácia úloh
   - Jakub dokončil triedu pre hľadanie miním a opravil spozorované chyby.
   - Na tento commit následne naviazal Matej, ktorý zefektívnil spôsob ukladania dát do pomocnej štruktúry,
     ktorá sa využíva v tejto triede.
@@ -22,16 +22,16 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
     pre sériovú komunikáciu s krokovým motorom.
   - Jano naprogramoval pingovanie jednotlivých portov za účelom otvorenia portu a následnej komunikácie.
 
-1. testovanie výberu a následného pingovania jednotlivých portov
+## 1. Testovanie výberu a následného pingovania jednotlivých portov
   - Následne tento prvok Jano a Jakub otestovali pomocou zariadenia arduino a spoločne aj so zvyškom tímu.
   - ošetrili vzniknuté chybové hlásenia, ktoré nastalo pri pingovaní portov.
   - V priebehu víkendu ukutočnili testovanie kontrolky zobrazujúcej pripojenie pri zmene portov, testovanie prebehlo úspešne.
 
-2. online stretnutie so zadávateľom a testovanie
+## 2. Online stretnutie so zadávateľom a testovanie
  - Tím má dohodnuté stretnutie so zadávateľom, ktoré prebehne online 11.12.2020 od 13:00.
  - Testovanie prebehne pomocou programu anydesk a na testovaní sa zúčastňuje celý tím.
 
-# Naplánované úlohy
+## 3. Naplánované úlohy
 <br>
 **UPRESNÍME PO STRETNUTÍ S CVIČIACIM**
 <br>
@@ -41,5 +41,5 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
 4. Matej - <br>
 5. Tím - <br>
 
-# Otázky na cvičiaceho
+## 4. Otázky na cvičiaceho
 1. ako includnuť potrebné knižnice do finálneho projektu ? <br>
