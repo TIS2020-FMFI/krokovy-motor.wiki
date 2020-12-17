@@ -7,7 +7,6 @@ Prítomní: Matej Komlóssy, Jakub Toma, Filip Sekerka, Ján Majerský <br>
 1. testovanie pingovania portov
 2. online stretnutie so zadávateľom a testovanie
 3. rozdelenie úloh na ďalší týždeň
-4. otázky na cvičiaceho
 <br>
 
 # Výsledky stretnutia
@@ -36,11 +35,5 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
 ## 3. Naplánované úlohy
 UPRESNÍME PO STRETNUTÍ S CVIČIACIM
 <br>
-1. Jakub - <br>
-2. Jano - <br>
-3. Filip - <br>
-4. Matej - <br>
-5. Tím - <br>
-
-## 4. Otázky na cvičiaceho
-1. ako includnuť potrebné knižnice do finálneho projektu ? <br>
+1. Tím - testovanie predbežného prototypu za prítomnosti zadávateľa <br>
+2. Komunikovanie so zadávaťeľom a implementácia prípádných fixov.
