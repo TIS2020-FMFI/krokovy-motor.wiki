@@ -42,7 +42,7 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
   - Na základe toho prijal od tímu program vo formáte jar.
 
 ## 3. Naplánované úlohy
-UPRESNÍME PO STRETNUTÍ S CVIČIACIM
+EŠTE UPRAVÍME V PRÍPADE POTREBY PO STRETNUTÍ S CVIČIACIM.
 <br>
 1. Jakub -  vytvoriť podrobný záznam zo stretnutia so zadávateľom zo dňa 18.12.<br>
 2. Filip, Matej -  napísať dokumentačné komentáre a vygenerovať javadoc.<br>
