@@ -7,7 +7,6 @@ Prítomní: Matej Komlóssy, Jakub Toma, Filip Sekerka, Ján Majerský <br>
 1. testovanie vol. 3
 2. stretnutie so zadávateľom
 3. naplánované úlohy
-4. otázky na cvičiaceho
 <br>
 
 # Výsledky stretnutia
@@ -28,7 +27,7 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
   - Ďalej bola aplikovaná zmena vo výpočte thety a zmena pri výpočte miním a nejaké ďaľšie zmeny, <br>
     ktoré Matej za pomoci celého tímu aplikoval.
   - Ďalej sme taktiež otestovali zobrazovanie grafu zo súboru, ktoré Matej implementoval.
-  - Na základe informácií z tohto testovania Jakub a Jano vytvorili thread pre meranie v režime LIVE MODE.
+  - Na základe informácií z tohto testovania Jakub a Jano implementovali ešte zmeny v procese vykreslovania grafu.
   - Program bol poskytnutý zadávateľovi na ďaľšie testovanie.
   - Zadávateľ otestoval program a poskytol výstup, ktorý Filip sprostredkoval na tímovom stretnutí.
 
@@ -36,7 +35,11 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
   - Tím sa stretáva so zadávateľom za účelom finálneho testovania vykonaných drobných úprav <br>
     a finalizácie prototypu programu.
   - Na základe stretnutia bude vytvorený podrobný záznam.
-  - ....
+  - Tím spoločne ešte implementoval drobné zmeny v meraní miním <br>
+    čím došlo k zvýšeniu presnosti výsledného grafu miním.
+  - Otestovali sme spoločne so zadávateľom celkovú funkcionalitu.
+  - Zadávateľ bol spokojný s výsledným projektom a schválil ho.
+  - Na základe toho prijal od tímu program vo formáte jar.
 
 ## 3. Naplánované úlohy
 UPRESNÍME PO STRETNUTÍ S CVIČIACIM
@@ -44,8 +47,4 @@ UPRESNÍME PO STRETNUTÍ S CVIČIACIM
 1. Jakub -  vytvoriť podrobný záznam zo stretnutia so zadávateľom zo dňa 18.12.<br>
 2. Filip, Matej -  napísať dokumentačné komentáre a vygenerovať javadoc.<br>
 3. Jano a Jakub -  aktualizovať dokumenty Katalóg požiadaviek a Návrh na základe najnovších zmien.<br>
-4. Filip -  vytvoriť readme súbor ako inštalačnú / používateľskú príručku<br>
-
-## 4. Otázky na cvičiaceho
-1. ako includnuť potrebné knižnice do finálneho projektu ? <br>
-2. cesta ku OMNIDRIVERU ?
+4. Filip -  vytvoriť readme súbor ako inštalačnú / používateľskú príručku.<br>
