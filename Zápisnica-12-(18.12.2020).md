@@ -42,9 +42,9 @@ V priebehu týždňa sa tím zaoberal nasledujúcimi úlohami spomenutými v age
 UPRESNÍME PO STRETNUTÍ S CVIČIACIM
 <br>
 1. Jakub -  vytvoriť podrobný záznam zo stretnutia so zadávateľom zo dňa 18.12.<br>
-2.  -  napísať dokumentačné komentáre a vygenerovať javadoc.<br>
-3.  -  aktualizovať dokumenty Katalóg požiadaviek a Návrh na základe najnovších zmien.<br>
-4.  -  vytvoriť readme súbor ako inštalačnú / používateľskú príručku<br>
+2. Filip, Matej -  napísať dokumentačné komentáre a vygenerovať javadoc.<br>
+3. Jano a Jakub -  aktualizovať dokumenty Katalóg požiadaviek a Návrh na základe najnovších zmien.<br>
+4. Filip -  vytvoriť readme súbor ako inštalačnú / používateľskú príručku<br>
 
 ## 4. Otázky na cvičiaceho
 1. ako includnuť potrebné knižnice do finálneho projektu ? <br>
